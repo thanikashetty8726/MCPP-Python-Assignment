@@ -30,5 +30,5 @@ while True:
         elif choice=="4":
             print(f"Division={divide(a,b)}")
     else:
-        print(f"Invalid choice")
+        print(f" Invalid choice" )
 
