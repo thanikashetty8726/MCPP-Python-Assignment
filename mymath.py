@@ -2,7 +2,7 @@
 def factorial(n):
     fact=1
     for i in range(1,n+1):
-        fact=fact*i
+        fact= fact*i
     return fact
 def is_prime(n):
     if n<=1:
@@ -12,7 +12,7 @@ def is_prime(n):
             return False
     return True
 def reverse_number(n):
-    rev=0
+    rev =0
     while n>0:
         rev=rev*10+n%10
         n//=10
