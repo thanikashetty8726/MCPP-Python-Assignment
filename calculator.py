@@ -14,7 +14,7 @@ while True:
     print("3. Multiply")
     print("4. Divide")
     print("5. Exit")
-    choice=input("Enter your choice:")
+    choice=input("Enter your choice: ")
     if choice=="5":
         print("Thank you for using the calculator. Bye!")
         break
