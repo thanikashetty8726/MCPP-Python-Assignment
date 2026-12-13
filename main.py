@@ -4,7 +4,7 @@ while True:
     print("2.Check prime number")
     print("3.Reverse number")
     print("4.Exit")
-    choice=input("Enter your choice:")
+    choice=input("Enter your choice: ")
     if choice=="4":
         print(f"Program ended")
         break
